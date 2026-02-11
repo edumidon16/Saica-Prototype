@@ -1,0 +1,27 @@
+MODEL-VIEW-VIEWMODEL
+
+Empezamos creando tres packgaes:
+	presentation:
+			navigation 
+			screens 
+			components 
+			viewmodel
+	domain:
+			model 
+			usecase
+			repository (interfaces)
+	data:
+			repository (impl)
+			local(room)
+			remote(api)
+			dto
+			mapper
+			
+
+El siguiente paso seria crear contrato de datos, el objetivo es:
+	1-Modelos de dominio (que datos maneja la app)
+	2-Interfaces de repositorio (contrato: de donde se obtienen)
+	3- Usercases (acciones)
+	4- Una implementacion en data
+	
+Empezamos en DOMAIN 
